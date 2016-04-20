@@ -6,3 +6,4 @@ Completed for this prompt: https://www.reddit.com/r/beginnerprojects/comments/3h
 
 **Potential Follow-up**
 * More lenient spelling options
+* Link to country information
